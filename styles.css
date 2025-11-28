@@ -1,0 +1,42 @@
+*{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+#h1box{
+    width: 20%;
+    font-size: 3rem;
+}
+/* container geral */
+.mainContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+/* container das tarefas */
+.mainCard{
+    width: 80vw;
+    height: 70vh;
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 50px;
+}
+
+/* box nova tarefas */
+.newTask{
+    display: flex;
+    flex-direction: row;
+    background-color: yellow;
+    width: 80%;
+}
+
+.task{
+    display: flex;
+    flex-direction: row;
+    background-color: blue;
+    width: 80%;
+    padding:10px 0 ;
+}
